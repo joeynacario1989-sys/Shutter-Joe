@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joey Nacario | AI Video Ads</title>
+<meta name="description" content="Joey Nacario makes AI video ads for e-commerce brands: animation, drama and UGC-style ads, backed by 16 years in operations and customer service.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='9' fill='%236fd3e3'/><text x='16' y='21' font-family='Arial' font-weight='bold' font-size='13' text-anchor='middle' fill='%23052129'>JN</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="logo"><span class="logo-mark">JN</span><span class="brand-name">Joey Nacario</span></a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#tools">Tools</a></li>
+      <li><a href="#process">Process</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a href="#contact" class="btn">Let's talk</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-photo" src="assets/joey.jpg" width="112" height="112" alt="Joey Nacario">
+    <p class="eyebrow">Hi, I'm Joey. I make AI video ads.</p>
+    <h1>Made with AI.<br><span class="grad">Run like clockwork.</span></h1>
+    <p class="lead">Animation, drama and UGC-style ads for e-commerce brands, from someone who spent years running the operations behind them.</p>
+    <div class="hero-cta">
+      <a href="#work" class="btn big">See the work</a>
+      <span class="count"><b id="adCount"></b> ads, <b id="hookCount"></b> hook versions</span>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div>
+      <h2>Meet the cleaning crew.</h2>
+      <p class="muted">A floss pick, a toothbrush and a tube of toothpaste walk onto a tooth. It's a fully AI-animated ad, cut with three different openings so the brand can test which one holds attention.</p>
+      <ul class="chips"><li>3D characters</li><li>AI animation</li><li>3 hooks</li><li>9:16</li></ul>
+    </div>
+    <div class="player" id="featured"></div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <section id="work" class="section">
+    <h2 class="h-xl">Selected work</h2>
+    <p class="muted">Vertical ads for e-commerce. Open any of them and switch between its hooks.</p>
+    <div class="work-bar">
+      <div class="filters" id="filters" role="group" aria-label="Filter by type"></div>
+      <div class="view-toggle" role="group" aria-label="Layout">
+        <button data-view="orbit" aria-pressed="true">Orbit</button>
+        <button data-view="wall" aria-pressed="false">Wall</button>
+      </div>
+    </div>
+    <p class="hint" id="hint"></p>
+    <div class="orbit" id="orbit"><div class="orbit-ring"></div><button class="orbit-center" id="center"></button></div>
+    <div class="wall" id="wall" hidden></div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="about">
+      <img src="assets/joey.jpg" width="300" height="300" alt="Portrait of Joey Nacario in a light denim jacket" loading="lazy">
+      <div>
+        <h2 class="h-xl">I cut ads for people who'd rather <span class="grad">skip them</span>.</h2>
+        <p class="lead">I'm a video editor with a photographer's eye. I shoot freelance, and I make videos for fun when nobody's asking. That's where I learned to care about light, framing and timing, and it goes into every AI scene I build and every cut I make.</p>
+        <p class="muted">I also studied Mass Communication and spent 16 years in customer service and Amazon operations, so I've heard buyers' questions and complaints first-hand. That's what my hooks are built on. Based in La Trinidad, Benguet, Philippines, and working remotely.</p>
+      </div>
+    </div>
+    <div class="about-grid">
+      <article class="card"><h3>Every ad gets options</h3><p>Nearly every concept comes with three to five hooks, so there's always something new to test.</p></article>
+      <article class="card"><h3>A range of styles</h3><p>3D characters, skeletons, pencil sketches, podcasts, store-aisle selfies and short dramas.</p></article>
+      <article class="card"><h3>Customer-first thinking</h3><p>Four years on live chat and email taught me what buyers ask, doubt and complain about.</p></article>
+      <article class="card"><h3>Organized by habit</h3><p>I'm used to deadlines, reports and coordinating across time zones. Your project won't go quiet.</p></article>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2 class="h-xl">Experience</h2>
+    <dl class="stats">
+      <div><dt>years in operations and customer service</dt><dd>16</dd></div>
+      <div><dt>Amazon stores managed across the US, UK, EU and Australia</dt><dd>8</dd></div>
+      <div><dt>customer service reps led, along with 4 supervisors</dt><dd>50</dd></div>
+    </dl>
+    <ol class="jobs">
+      <li><span class="when">Oct 2022 – Nov 2026</span><div><h3>Transportation &amp; Distribution Coordinator</h3><p class="where">Wholesome Goods Incorporated, Florida, USA (remote)</p><p>Ran inventory for 8 Amazon stores, scheduled transfers between 3PL warehouses and Amazon fulfillment centers, and prepared performance reports for executives.</p></div></li>
+      <li><span class="when">Jun 2018 – Oct 2022</span><div><h3>Customer Service Specialist, Chat &amp; Email</h3><p class="where">Wholesome Goods Incorporated, Florida, USA (remote)</p><p>Resolved customer issues over live chat and email, tracked recurring pain points and worked with internal teams to fix them.</p></div></li>
+      <li><span class="when">Apr 2017 – Jul 2018</span><div><h3>Operations Manager</h3><p class="where">T-Mobile / Teleperformance, Cagayan de Oro</p><p>Managed 4 supervisors and 50 representatives, and worked with US counterparts on performance and customer satisfaction.</p></div></li>
+      <li><span class="when">Jul 2010 – Apr 2017</span><div><h3>Operations Supervisor</h3><p class="where">Navient / Teleperformance, Baguio City</p><p>Supervised daily operations, coached agents and tracked team performance against client targets.</p></div></li>
+      <li><span class="when">2005 – 2008</span><div><h3>BA in Mass Communication</h3><p class="where">University of the Cordilleras</p></div></li>
+    </ol>
+  </section>
+
+  <section id="tools" class="section">
+    <h2 class="h-xl">Tools</h2>
+    <div class="tool-groups">
+      <div><h3>Video and design</h3><ul class="chips"><li>CapCut</li><li>Canva</li><li>Seedance</li><li>Kling AI</li><li>ChatGPT</li></ul></div>
+      <div><h3>E-commerce and logistics</h3><ul class="chips"><li>Amazon Seller Central</li><li>Inventory Planner</li><li>Walmart Retail Tool</li><li>ShipBob</li><li>Flexport</li><li>Huboo</li><li>GRL</li></ul></div>
+      <div><h3>Admin and support</h3><ul class="chips"><li>Asana</li><li>Re:amaze</li><li>Microsoft Excel</li><li>Google Sheets</li></ul></div>
+    </div>
+  </section>
+
+  <section id="process" class="section">
+    <h2 class="h-xl">How it works</h2>
+    <ol class="steps">
+      <li><h3>Brief</h3><p>Send a script, a product link or a reference ad. I'll ask about anything that's missing.</p></li>
+      <li><h3>Plan</h3><p>We agree on the style, the number of hooks and the deadline.</p></li>
+      <li><h3>Make</h3><p>I generate the characters, scenes and voices, then edit in the pacing, captions and sound.</p></li>
+      <li><h3>Revise</h3><p>You send notes on the cut and I work through them.</p></li>
+      <li><h3>Deliver</h3><p>You get each hook as its own finished file, ready to upload.</p></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2 class="h-xxl">Got an ad <span class="grad">in mind?</span></h2>
+    <p class="lead">Send me the product or a reference you like, and we'll start from there.</p>
+    <div class="contact-btns" id="contactBtns"></div>
+  </section>
+</main>
+
+<footer class="footer"><span>© <span id="yr"></span> Joey Nacario</span><a href="#top">Back to top</a></footer>
+
+<dialog class="modal" id="modal" aria-labelledby="mTitle">
+  <div class="modal-head"><div><b id="mTitle"></b><span id="mCat"></span></div><button id="mClose" aria-label="Close">✕</button></div>
+  <div class="modal-frame" id="mFrame"></div>
+  <div class="modal-foot"><div class="hooks" id="mHooks" role="group" aria-label="Hook versions"></div><a id="mDrive" target="_blank" rel="noopener">Open in Drive</a></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
